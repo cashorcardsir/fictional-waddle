@@ -1747,6 +1747,7 @@
 ||ojmqsgdzjcufq.site^
 ||ojwblyznkhapl.site^
 ||ojyktbviwfbqx.site^
+||ojyozgssbtnkt.site^
 ||okcofliawoyst.online^
 ||okdgoinhgjnhc.website^
 ||okgwvamwlosem.site^
@@ -1842,7 +1843,6 @@
 ||pezdiplheaqfj.site^
 ||pfadviqifnwfe.online^
 ||pfcfngllppeol.site^
-||pffbvnlvgcxwi.com^
 ||pfhwuomokrcce.space^
 ||pfrlonhkozhuc.online^
 ||pfstwurybcqnv.space^
@@ -2488,7 +2488,6 @@
 ||ummgfbvdwgrhl.site^
 ||umppzuuvjgbjs.website^
 ||umughhezczfpy.site^
-||umuoekkwazn.com^
 ||umvgtzcfnbbmv.space^
 ||unionsttrack.com^
 ||unncabfncpuvw.space^
