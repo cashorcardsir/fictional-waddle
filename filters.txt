@@ -1,6 +1,14 @@
 ||15.204.104.87^
+||157.90.33.78^
+||157.90.33.79^
 ||167.99.154.23^
 ||172.241.31.224^
+||178.63.248.48^
+||178.63.248.49^
+||178.63.248.50^
+||178.63.248.53^
+||178.63.248.54^
+||178.63.248.55^
 ||31.250.102.34.bc.googleusercontent.com^
 ||34.102.250.31^
 ||34.160.134.83^
@@ -1208,7 +1216,6 @@
 ||juajrqhbiziny.space^
 ||jubmxyrmpdthm.space^
 ||juoanvouymacf.site^
-||juoyvreicje.com^
 ||jurjdpyqrgezo.site^
 ||juvwamljginkv.space^
 ||jvaxsufsyldqj.space^
