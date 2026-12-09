@@ -1332,7 +1332,6 @@
 ||kpjxzrynvrkkd.online^
 ||kpyktnhvzxzdb.online^
 ||kqgjlaunyqwrk.online^
-||kqshzqadfbytl.com^
 ||kqtnaffyyovcq.online^
 ||kqvztydluxgxh.online^
 ||krjyiwbdhujke.space^
@@ -1636,6 +1635,7 @@
 ||niqcdzpghwcvj.space^
 ||nisjslzjxhyvl.site^
 ||niueiqsndsbcz.space^
+||nizzgtdumgznb.space^
 ||njhomnejxycer.space^
 ||njkoiypappleo.website^
 ||njzrirvxprspg.site^
@@ -3061,7 +3061,6 @@
 ||zfbtyicysqsyo.site^
 ||zfoickexwpjma.online^
 ||zfqbutphtgciv.space^
-||zftrddvyha.com^
 ||zfzuptvwpwtja.site^
 ||zhgcmhqmojdnc.site^
 ||zhigweuezkmqp.website^
