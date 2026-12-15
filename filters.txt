@@ -1743,6 +1743,7 @@
 ||kqgjlaunyqwrk.online^
 ||kqtnaffyyovcq.online^
 ||kqvztydluxgxh.online^
+||krhleyjnkgeiw.online^
 ||krjyiwbdhujke.space^
 ||krkkjtdyhxtpx.space^
 ||krkqqmpvemkui.website^
@@ -3318,6 +3319,7 @@
 ||uudzkdihvjtit.site^
 ||uufujrlqchjie.space^
 ||uukbtimmfcjtj.website^
+||uuqznrzpjlast.site^
 ||uusgqmfamqifa.website^
 ||uushiczvfjrqx.space^
 ||uutgblvypeoss.site^
